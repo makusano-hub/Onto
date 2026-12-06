@@ -1061,26 +1061,6 @@
     
 
 
-    <!-- https://makusano-hub.github.io/Onto/ontologia#ComerenDinos -->
-
-    <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#ComerenDinos">
-        <rdf:type rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Comida"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Dinos_Pizza"/>
-        <Ontologia2:Nombre xml:lang="es">Comer en el Dino's Pizza</Ontologia2:Nombre>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- https://makusano-hub.github.io/Onto/ontologia#ComerenRestraurant -->
-
-    <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#ComerenRestraurant">
-        <rdf:type rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Comida"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Cormoran_de_las_rocas"/>
-        <Ontologia2:Nombre xml:lang="es">Comer en el Cormorán de las rocas</Ontologia2:Nombre>
-    </owl:NamedIndividual>
-    
-
-
     <!-- https://makusano-hub.github.io/Onto/ontologia#Cormoran_de_las_rocas -->
 
     <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#Cormoran_de_las_rocas">
@@ -1828,19 +1808,6 @@
     
 
 
-    <!-- https://makusano-hub.github.io/Onto/ontologia#Almorzar -->
-
-    <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#Almorzar">
-        <rdf:type rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Comida"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Cormoran_de_las_rocas"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Dinos_Pizza"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Masay"/>
-        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Sotitos_bar"/>
-        <Ontologia2:Nombre xml:lang="es">Almorzar</Ontologia2:Nombre>
-    </owl:NamedIndividual>
-    
-
-
     <!-- https://makusano-hub.github.io/Onto/ontologia#Apuesta -->
 
     <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#Apuesta">
@@ -1891,7 +1858,20 @@
         <Ontologia2:ubicadoEnCiudad rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Punta_Arenas"/>
         <Ontologia2:Nombre xml:lang="es">Café Inmigrantes</Ontologia2:Nombre>
     </owl:NamedIndividual>
-    
+
+
+
+    <!-- https://makusano-hub.github.io/Onto/ontologia#Comer -->
+
+    <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#Comer">
+        <rdf:type rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Comida"/>
+        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Cormoran_de_las_rocas"/>
+        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Dinos_Pizza"/>
+        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Masay"/>
+        <Ontologia2:seRealizaEn rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Sotitos_bar"/>
+        <Ontologia2:Nombre xml:lang="es">Comer</Ontologia2:Nombre>
+    </owl:NamedIndividual>
+
 
 
     <!-- https://makusano-hub.github.io/Onto/ontologia#Dreams -->
