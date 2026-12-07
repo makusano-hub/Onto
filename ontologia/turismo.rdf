@@ -11,8 +11,8 @@
     <owl:Ontology rdf:about="https://makusano-hub.github.io/Onto/ontologia">
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-26</dcterms:created>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-26</dcterms:modified>
-        <owl:versionInfo>1.3.0</owl:versionInfo>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-06</dcterms:modified>
+        <owl:versionInfo>1.4.0</owl:versionInfo>
         <rdfs:comment xml:lang="es">Lugares, actividades, ciudades, comunas y provincias de la Región de Magallanes y de la Antártica Chilena, con sus modelos 3D.</rdfs:comment>
         <rdfs:label xml:lang="es">Ontología de turismo de la Región de Magallanes</rdfs:label>
     </owl:Ontology>
@@ -1072,6 +1072,21 @@
     
 
 
+    <!-- https://makusano-hub.github.io/Onto/ontologia#Cueva_del_Milodon -->
+
+    <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#Cueva_del_Milodon">
+        <rdf:type rdf:resource="https://makusano-hub.github.io/Onto/ontologia#Reserva"/>
+        <Ontologia2:ubicadoEnComuna rdf:resource="https://makusano-hub.github.io/Onto/ontologia#PuertoNatales"/>
+        <Ontologia2:Descripcion xml:lang="es">Tres cuevas donde en 1895 se hallaron restos del milodón, un perezoso gigante extinto. La mayor mide 30 m de alto y 200 m de profundidad, y guarda una réplica del animal</Ontologia2:Descripcion>
+        <Ontologia2:Nombre xml:lang="es">Monumento Natural Cueva del Milodón</Ontologia2:Nombre>
+        <Ontologia2:tieneModelo3D rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">modelos3d/Natural_Mylodon_Cave_.glb</Ontologia2:tieneModelo3D>
+        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q1483271"/>
+        <Ontologia2:Latitud rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-51.57</Ontologia2:Latitud>
+        <Ontologia2:Longitud rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-72.62</Ontologia2:Longitud>
+    </owl:NamedIndividual>
+
+
+
     <!-- https://makusano-hub.github.io/Onto/ontologia#DiegoAlmagro -->
 
     <owl:NamedIndividual rdf:about="https://makusano-hub.github.io/Onto/ontologia#DiegoAlmagro">
@@ -1110,6 +1125,7 @@
         <Ontologia2:Nombre xml:lang="es">Fuerte Bulnes</Ontologia2:Nombre>
         <Ontologia2:requierePermisoAutoridad rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Ontologia2:requierePermisoAutoridad>
         <Ontologia2:tieneTemporada rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Ontologia2:tieneTemporada>
+        <Ontologia2:tieneModelo3D rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">modelos3d/Fuerte_Bulnes_Diorama.glb</Ontologia2:tieneModelo3D>
         <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2362268"/>
         <Ontologia2:Latitud rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-53.63</Ontologia2:Latitud>
         <Ontologia2:Longitud rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-70.92</Ontologia2:Longitud>
